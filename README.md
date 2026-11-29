@@ -44,6 +44,16 @@ flowchart LR
 
 ---
 
+## Prerequisites
+
+| Need | Details |
+| --- | --- |
+| Okta | Application Administrator or Super Admin |
+| SendGrid | Admin access to create an SSO configuration |
+| Authentication policy | One that requires two factors, applied to the app |
+
+---
+
 ## How it works
 
 ### 1. Add SendGrid from the Okta Integration Network
@@ -72,6 +82,18 @@ Verified the SHA-2 signing certificate is active and the authentication policy r
 | MFA | Authentication policy requires two factors | ✅ |
 | Just in time | Account created on first sign in | ✅ |
 | Certificate | SHA-2 active | ✅ |
+
+---
+
+## Verification checklist
+
+- [x] SendGrid added from the OIN with SAML 2.0
+- [x] SendGrid SSO configuration has Okta's issuer, sign in link and certificate
+- [x] SendGrid's integration ID saved in Okta
+- [x] SHA-2 signing certificate active
+- [x] Authentication policy requires two factors
+- [x] IdP initiated and SP initiated sign in both work
+- [x] Account created on first sign in
 
 ---
 
